@@ -1,0 +1,105 @@
+---
+import SiteLayout from '../layouts/SiteLayout.astro';
+import SiteFooter from '../components/SiteFooter.astro';
+import pageStyles0 from '../styles/commands.css?url';
+import CommandList from '../components/CommandList.astro';
+---
+<SiteLayout styles={[pageStyles0]} title="指令教學 | 小喵喵 Discord Bot" description="小喵喵 Discord Bot 指令使用教學，查看各項功能與指令使用方式。">
+<header class="site-header">
+        <div class="container header-container">
+
+
+            <a class="logo" href="/">
+                <img src="/style/cat.png" alt="小喵喵 Logo">
+                <span>小喵喵</span>
+            </a>
+
+            <button type="button" class="menu-toggle" aria-label="開啟選單" aria-controls="mainNav" aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <nav id="mainNav">
+                <a href="/">返回首頁</a>
+                <a href="#commands">指令列表</a>
+            </nav>
+
+        </div>
+
+
+    </header>
+
+    <section class="command-hero">
+        <div class="container">
+
+
+            <span class="eyebrow">COMMAND GUIDE</span>
+
+            <h1>小喵喵指令教學</h1>
+
+            <p>
+                查看小喵喵提供的 Discord 指令與使用方式。
+                <br>
+                每個功能都整理在同一頁，方便快速查找。
+            </p>
+
+            <div class="command-search">
+                <label for="commandSearch">搜尋指令</label>
+                <input type="search" id="commandSearch" placeholder="搜尋指令或功能..." autocomplete="off">
+            </div>
+
+        </div>
+
+
+    </section>
+
+    <main>
+
+        <section id="commands" class="commands-section">
+            <div class="container">
+
+
+                <div class="section-heading">
+                    <span class="eyebrow">COMMANDS</span>
+                    <h2>指令列表</h2>
+                    <p>選擇你需要的功能，查看完整使用方式。</p>
+                </div>
+
+                <CommandList />
+            </div>
+        </section>
+
+        <section class="command-footer">
+
+
+            <div class="container">
+
+                <div class="command-footer-box">
+
+
+                    <h2>還不知道要使用什麼功能？</h2>
+
+                    <p>
+                        回到首頁再看看吧！
+                    </p>
+
+                    <a href="/" class="btn btn-primary">
+                        返回首頁
+                    </a>
+
+                </div>
+
+            </div>
+
+
+        </section>
+
+    </main>
+
+    <SiteFooter />
+</SiteLayout>
+
+<script>
+  import '../scripts/commands';
+</script>

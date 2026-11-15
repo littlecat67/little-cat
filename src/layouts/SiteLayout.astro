@@ -1,0 +1,33 @@
+---
+import baseStyles from '../styles/index.css?url';
+import responsiveStyles from '../styles/responsive.css?url';
+import themeStyles from '../styles/theme.css?url';
+
+interface Props {
+  title: string;
+  description: string;
+  styles?: string[];
+}
+const { title, description, styles = [] } = Astro.props;
+const image = new URL('/style/cat.png', Astro.site ?? Astro.url);
+---
+<!doctype html>
+<html lang="zh-TW">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#eaf5ff" />
+    <meta name="description" content={description} />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content={image.href} />
+    <link rel="icon" href="/style/cat.png" type="image/png" />
+    {[baseStyles, ...styles, responsiveStyles, themeStyles].map(href => <link rel="stylesheet" href={href} />)}
+    <title>{title}</title>
+  </head>
+  <body><slot /></body>
+</html>
+<script>
+  import '../scripts/site';
+</script>

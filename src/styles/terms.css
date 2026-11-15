@@ -1,0 +1,160 @@
+nav li {
+    list-style: none;
+}
+
+.terms-card {
+    margin-bottom: 18px;
+    scroll-margin-top: 90px;
+    padding: 36px 40px;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    line-height: 1.85;
+}
+
+.terms-card h2 {
+    margin: 0 0 28px;
+    padding-bottom: 16px;
+    color: var(--text);
+    border-bottom: 1px solid var(--border);
+    font-size: 1.5rem;
+    line-height: 1.4;
+}
+
+.terms-card h3 {
+    margin: 36px 0 12px;
+    color: var(--text);
+    font-size: 1.05rem;
+    line-height: 1.5;
+}
+
+.terms-card p {
+    margin: 0 0 14px;
+    color: var(--text-soft);
+    font-size: .9rem;
+}
+
+.terms-card strong {
+    color: var(--text);
+    font-weight: 600;
+}
+
+.terms-card ul {
+    margin: 12px 0 20px;
+    padding-left: 22px;
+    color: var(--text-soft);
+}
+
+.terms-card li {
+    margin: 7px 0;
+    padding-left: 4px;
+    font-size: .9rem;
+}
+
+.terms-card li::marker {
+    color: var(--accent);
+}
+
+.highlight-box {
+    margin: 24px 0;
+    padding: 16px 18px;
+    background: var(--surface-hover);
+    border: 1px solid var(--surface-hover);
+    border-left: 3px solid var(--accent);
+    border-radius: 8px;
+}
+
+.highlight-box p {
+    margin: 0;
+    color: var(--text-soft);
+}
+
+.terms-card a {
+    color: var(--accent);
+    transition: color .2s;
+}
+
+.terms-card a:hover {
+    color: var(--accent-hover);
+}
+
+#inviteBtnBottom {
+    min-height: 46px;
+    padding: 0 20px;
+    border: 0;
+    border-radius: 9px;
+    color: var(--accent-text);
+    background: var(--accent);
+    font: inherit;
+    font-size: .92rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background .2s, transform .2s;
+}
+
+#inviteBtnBottom:hover {
+    background: var(--accent-hover);
+    transform: translateY(-1px);
+}
+
+#inviteBtnBottom:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 3px;
+}
+
+@media (max-width: 760px) {
+    .terms-card {
+        padding: 26px 22px;
+        border-radius: 12px;
+        line-height: 1.8;
+    }
+
+
+    .terms-card h2 {
+        margin-bottom: 24px;
+        padding-bottom: 14px;
+        font-size: 1.3rem;
+    }
+
+    .terms-card h3 {
+        margin-top: 30px;
+        font-size: 1rem;
+    }
+
+    .terms-card p,
+    .terms-card li {
+        font-size: .86rem;
+    }
+
+    .terms-card ul {
+        padding-left: 20px;
+    }
+
+    .highlight-box {
+        padding: 14px 15px;
+    }
+
+
+}
+
+@media (max-width: 450px) {
+    .terms-card {
+        padding: 22px 17px;
+    }
+
+
+    .terms-card h2 {
+        font-size: 1.2rem;
+    }
+
+    .terms-card h3 {
+        margin-top: 26px;
+    }
+
+    .terms-card p,
+    .terms-card li {
+        font-size: .84rem;
+    }
+
+
+}

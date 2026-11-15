@@ -1,0 +1,38 @@
+---
+import SiteLayout from '../layouts/SiteLayout.astro';
+import SiteFooter from '../components/SiteFooter.astro';
+import pageStyles0 from '../styles/404.css?url';
+---
+<SiteLayout styles={[pageStyles0]} title="404 - 找不到頁面 | 小喵喵" description="找不到這個頁面，小喵喵帶你回到首頁。">
+<header class="document-header simple-header">
+        <div class="container header-container">
+            <a class="logo" href="/">
+                <img src="/style/cat.png" alt="小喵喵 Logo">
+                <span>小喵喵</span>
+            </a>
+
+
+            <nav>
+                <ul>
+                    <li><a href="/">返回首頁</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="hero error-hero">
+        <div class="container">
+            <img src="/style/cat.png" alt="小喵喵" class="error-img">
+
+            <h1 class="error-code">404</h1>
+            <h2>找不到路徑喵！</h2>
+            <p>這個頁面不存在，可能已經被移除或網址輸入錯誤。</p>
+
+            <div class="back-home">
+                <a class="btn-primary" href="/">回到首頁</a>
+            </div>
+        </div>
+    </main>
+
+    <SiteFooter />
+</SiteLayout>

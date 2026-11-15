@@ -1,0 +1,1202 @@
+[
+  {
+    "path": "rpg player bag",
+    "category": "rpg / player",
+    "description": "查看個人資訊",
+    "usage": "/rpg player bag",
+    "arguments": []
+  },
+  {
+    "path": "rpg player eat",
+    "category": "rpg / player",
+    "description": "RPG吃東西回復血量",
+    "usage": "/rpg player eat <食物> [數量]",
+    "arguments": [
+      {
+        "name": "食物",
+        "description": "要吃的食物"
+      },
+      {
+        "name": "數量",
+        "description": "要吃的數量(0=自動分配)"
+      }
+    ]
+  },
+  {
+    "path": "rpg player upgrade",
+    "category": "rpg / player",
+    "description": "RPG升級能力",
+    "usage": "/rpg player upgrade <能力>",
+    "arguments": [
+      {
+        "name": "能力",
+        "description": "要提升的能力"
+      }
+    ]
+  },
+  {
+    "path": "rpg player give",
+    "category": "rpg / player",
+    "description": "給予其他玩家物品",
+    "usage": "/rpg player give <玩家> <物品> [數量]",
+    "arguments": [
+      {
+        "name": "玩家",
+        "description": "要給予的玩家"
+      },
+      {
+        "name": "物品",
+        "description": "要給予的物品"
+      },
+      {
+        "name": "數量",
+        "description": "要給予的數量(預設為1)"
+      }
+    ]
+  },
+  {
+    "path": "rpg economy sell",
+    "category": "rpg / economy",
+    "description": "RPG賣出物品",
+    "usage": "/rpg economy sell <物品> [數量]",
+    "arguments": [
+      {
+        "name": "物品",
+        "description": "要賣出的物品"
+      },
+      {
+        "name": "數量",
+        "description": "要賣出的數量(1)"
+      }
+    ]
+  },
+  {
+    "path": "rpg economy buy",
+    "category": "rpg / economy",
+    "description": "RPG買入物品",
+    "usage": "/rpg economy buy <物品> [數量]",
+    "arguments": [
+      {
+        "name": "物品",
+        "description": "要買入的物品"
+      },
+      {
+        "name": "數量",
+        "description": "要買入的數量(1)"
+      }
+    ]
+  },
+  {
+    "path": "rpg economy pay",
+    "category": "rpg / economy",
+    "description": "付錢給別人 抽5%手續費(公會除外)",
+    "usage": "/rpg economy pay <玩家> <錢>",
+    "arguments": [
+      {
+        "name": "玩家",
+        "description": "拿錢的玩家"
+      },
+      {
+        "name": "錢",
+        "description": "要付的錢"
+      }
+    ]
+  },
+  {
+    "path": "rpg economy guild",
+    "category": "rpg / economy",
+    "description": "RPG玩家公會",
+    "usage": "/rpg economy guild <動作> [公會]",
+    "arguments": [
+      {
+        "name": "動作",
+        "description": "執行動作"
+      },
+      {
+        "name": "公會",
+        "description": "RPG公會"
+      }
+    ]
+  },
+  {
+    "path": "rpg economy dice",
+    "category": "rpg / economy",
+    "description": "RPG遊玩比大小",
+    "usage": "/rpg economy dice <錢> [骰子]",
+    "arguments": [
+      {
+        "name": "錢",
+        "description": "要賭的錢"
+      },
+      {
+        "name": "骰子",
+        "description": "骰子數量(預設2)"
+      }
+    ]
+  },
+  {
+    "path": "rpg economy blackjack",
+    "category": "rpg / economy",
+    "description": "RPG遊玩21點",
+    "usage": "/rpg economy blackjack <錢>",
+    "arguments": [
+      {
+        "name": "錢",
+        "description": "要賭的錢"
+      }
+    ]
+  },
+  {
+    "path": "rpg economy gift",
+    "category": "rpg / economy",
+    "description": "領取RPG獎勵代碼",
+    "usage": "/rpg economy gift <代碼>",
+    "arguments": [
+      {
+        "name": "代碼",
+        "description": "要兌換的代碼"
+      }
+    ]
+  },
+  {
+    "path": "rpg economy rank",
+    "category": "rpg / economy",
+    "description": "查看RPG玩家經濟排名",
+    "usage": "/rpg economy rank [玩家]",
+    "arguments": [
+      {
+        "name": "玩家",
+        "description": "要查詢的玩家"
+      }
+    ]
+  },
+  {
+    "path": "rpg economy shop",
+    "category": "rpg / economy",
+    "description": "查看其他玩家的商店",
+    "usage": "/rpg economy shop",
+    "arguments": []
+  },
+  {
+    "path": "rpg work hunt",
+    "category": "rpg / work",
+    "description": "開始打獵",
+    "usage": "/rpg work hunt",
+    "arguments": []
+  },
+  {
+    "path": "rpg work fish",
+    "category": "rpg / work",
+    "description": "RPG釣魚",
+    "usage": "/rpg work fish",
+    "arguments": []
+  },
+  {
+    "path": "rpg work cook",
+    "category": "rpg / work",
+    "description": "RPG烹煮食物",
+    "usage": "/rpg work cook <食物> [數量]",
+    "arguments": [
+      {
+        "name": "食物",
+        "description": "要烹煮的食物"
+      },
+      {
+        "name": "數量",
+        "description": "要烹煮的數量(預設為1)"
+      }
+    ]
+  },
+  {
+    "path": "rpg work mine",
+    "category": "rpg / work",
+    "description": "RPG開始挖礦吧",
+    "usage": "/rpg work mine",
+    "arguments": []
+  },
+  {
+    "path": "rpg work chop",
+    "category": "rpg / work",
+    "description": "砍樹取得木頭",
+    "usage": "/rpg work chop",
+    "arguments": []
+  },
+  {
+    "path": "rpg work collect",
+    "category": "rpg / work",
+    "description": "RPG採集藥草",
+    "usage": "/rpg work collect",
+    "arguments": []
+  },
+  {
+    "path": "rpg work farm",
+    "category": "rpg / work",
+    "description": "RPG種植植物(幼苗)",
+    "usage": "/rpg work farm [幼苗]",
+    "arguments": [
+      {
+        "name": "幼苗",
+        "description": "要種植的幼苗"
+      }
+    ]
+  },
+  {
+    "path": "rpg work craft",
+    "category": "rpg / work",
+    "description": "RPG製作合成物品",
+    "usage": "/rpg work craft [物品] [數量]",
+    "arguments": [
+      {
+        "name": "物品",
+        "description": "要合成的物品(search)"
+      },
+      {
+        "name": "數量",
+        "description": "要合成的數量(1)"
+      }
+    ]
+  },
+  {
+    "path": "rpg battle setting",
+    "category": "rpg / battle",
+    "description": "啟用/關閉個人對戰",
+    "usage": "/rpg battle setting <模式>",
+    "arguments": [
+      {
+        "name": "模式",
+        "description": "選擇設定/查看模式"
+      }
+    ]
+  },
+  {
+    "path": "rpg battle request",
+    "category": "rpg / battle",
+    "description": "請求與玩家對戰",
+    "usage": "/rpg battle request <玩家>",
+    "arguments": [
+      {
+        "name": "玩家",
+        "description": "要對戰的玩家"
+      }
+    ]
+  },
+  {
+    "path": "rpg help",
+    "category": "rpg / Sub Command",
+    "description": "顯示RPG系統的教學介紹與功能說明",
+    "usage": "/rpg help <教學>",
+    "arguments": [
+      {
+        "name": "教學",
+        "description": "選擇要看的教學"
+      }
+    ]
+  },
+  {
+    "path": "rpg deleteaccount",
+    "category": "rpg / Sub Command",
+    "description": "刪除RPG帳號",
+    "usage": "/rpg deleteaccount",
+    "arguments": []
+  },
+  {
+    "path": "rpg createaccount",
+    "category": "rpg / Sub Command",
+    "description": "創建RPG帳號",
+    "usage": "/rpg createaccount",
+    "arguments": []
+  },
+  {
+    "path": "rpg info",
+    "category": "rpg / Sub Command",
+    "description": "查看RPG資訊",
+    "usage": "/rpg info <物品>",
+    "arguments": [
+      {
+        "name": "物品",
+        "description": "要查看的物品"
+      }
+    ]
+  },
+  {
+    "path": "rpg dev-explore",
+    "category": "rpg / Sub Command",
+    "description": "RPG探索遊戲開發模式",
+    "usage": "/rpg dev-explore <模組>",
+    "arguments": [
+      {
+        "name": "模組",
+        "description": "Json檔案模組"
+      }
+    ]
+  },
+  {
+    "path": "rpg explore",
+    "category": "rpg / Sub Command",
+    "description": "RPG探索遊戲",
+    "usage": "/rpg explore",
+    "arguments": []
+  },
+  {
+    "path": "rpg recipe",
+    "category": "rpg / Sub Command",
+    "description": "RPG製作物品的配方與取得數量",
+    "usage": "/rpg recipe [物品]",
+    "arguments": [
+      {
+        "name": "物品",
+        "description": "要查看的物品(search)"
+      }
+    ]
+  },
+  {
+    "path": "help",
+    "category": "指令",
+    "description": "查詢指令的資訊",
+    "usage": "/help <指令>",
+    "arguments": [
+      {
+        "name": "指令",
+        "description": "輸入斜線指令或文字指令"
+      }
+    ]
+  },
+  {
+    "path": "leave-server",
+    "category": "指令",
+    "description": "Leave server for developer",
+    "usage": "/leave-server <guild_id>",
+    "arguments": [
+      {
+        "name": "guild_id",
+        "description": "…"
+      }
+    ]
+  },
+  {
+    "path": "send-dev",
+    "category": "指令",
+    "description": "Send message for developer",
+    "usage": "/send-dev",
+    "arguments": []
+  },
+  {
+    "path": "dctw vote-server",
+    "category": "dctw / Sub Command",
+    "description": "投票已上傳的伺服器",
+    "usage": "/dctw vote-server <伺服器> [key]",
+    "arguments": [
+      {
+        "name": "伺服器",
+        "description": "選擇伺服器(可使用id)"
+      },
+      {
+        "name": "key",
+        "description": "手動帶入API Key"
+      }
+    ]
+  },
+  {
+    "path": "dctw vote-bot",
+    "category": "dctw / Sub Command",
+    "description": "投票已上傳的機器人",
+    "usage": "/dctw vote-bot <機器人> [key]",
+    "arguments": [
+      {
+        "name": "機器人",
+        "description": "選擇機器人(可使用id)"
+      },
+      {
+        "name": "key",
+        "description": "手動帶入API Key"
+      }
+    ]
+  },
+  {
+    "path": "dctw bump-bot",
+    "category": "dctw / Sub Command",
+    "description": "置頂自己的機器人",
+    "usage": "/dctw bump-bot <機器人> [key]",
+    "arguments": [
+      {
+        "name": "機器人",
+        "description": "選擇機器人(可使用id)"
+      },
+      {
+        "name": "key",
+        "description": "手動帶入API Key"
+      }
+    ]
+  },
+  {
+    "path": "dctw bump-server",
+    "category": "dctw / Sub Command",
+    "description": "置頂使用指令的這個伺服器",
+    "usage": "/dctw bump-server [key]",
+    "arguments": [
+      {
+        "name": "key",
+        "description": "手動帶入API Key"
+      }
+    ]
+  },
+  {
+    "path": "dctw manage-key",
+    "category": "dctw / Sub Command",
+    "description": "管理自己的API Key",
+    "usage": "/dctw manage-key <動作> [key]",
+    "arguments": [
+      {
+        "name": "動作",
+        "description": "管理動作"
+      },
+      {
+        "name": "key",
+        "description": "API Key"
+      }
+    ]
+  },
+  {
+    "path": "dctw auto-bump-bots",
+    "category": "dctw / Sub Command",
+    "description": "設定DCTW自動置頂機器人",
+    "usage": "/dctw auto-bump-bots <動作> [機器人] [時間]",
+    "arguments": [
+      {
+        "name": "動作",
+        "description": "管理動作"
+      },
+      {
+        "name": "機器人",
+        "description": "選擇機器人(可使用id)"
+      },
+      {
+        "name": "時間",
+        "description": "幾點自動置頂(1-24)"
+      }
+    ]
+  },
+  {
+    "path": "輸入法切換",
+    "category": "指令",
+    "description": "翻譯忘記切換輸入法的文字",
+    "usage": "/輸入法切換 <文字>",
+    "arguments": [
+      {
+        "name": "文字",
+        "description": "要轉換的文字"
+      }
+    ]
+  },
+  {
+    "path": "export",
+    "category": "指令",
+    "description": "Export a channel's message history to an HTML file (Admin only).",
+    "usage": "/export <channel> [limit] [embed_images] [output_dir]",
+    "arguments": [
+      {
+        "name": "channel",
+        "description": "The text channel to export"
+      },
+      {
+        "name": "limit",
+        "description": "Maximum number of messages to fetch (1–5000, default 4500, 0 = max)"
+      },
+      {
+        "name": "embed_images",
+        "description": "Embed avatars/images as base64 for a fully offline HTML file"
+      },
+      {
+        "name": "output_dir",
+        "description": "Sub-directory inside the exports folder (default: exports/)"
+      }
+    ]
+  },
+  {
+    "path": "fakebot delete",
+    "category": "fakebot / Sub Command",
+    "description": "刪除已創建的分身機器人",
+    "usage": "/fakebot delete",
+    "arguments": []
+  },
+  {
+    "path": "fakebot create",
+    "category": "fakebot / Sub Command",
+    "description": "創建一台分身機器人",
+    "usage": "/fakebot create <頻道> <指令字元>",
+    "arguments": [
+      {
+        "name": "頻道",
+        "description": "綁定頻道"
+      },
+      {
+        "name": "指令字元",
+        "description": "觸發指令的字元"
+      }
+    ]
+  },
+  {
+    "path": "fakebot manage",
+    "category": "fakebot / Sub Command",
+    "description": "管理已創建的分身機器人",
+    "usage": "/fakebot manage <動作> <指令>",
+    "arguments": [
+      {
+        "name": "動作",
+        "description": "管理動作"
+      },
+      {
+        "name": "指令",
+        "description": "要管理的指令"
+      }
+    ]
+  },
+  {
+    "path": "tool invite",
+    "category": "tool / Sub Command",
+    "description": "查詢自己的邀請被使用的次數",
+    "usage": "/tool invite [成員]",
+    "arguments": [
+      {
+        "name": "成員",
+        "description": "成員"
+      }
+    ]
+  },
+  {
+    "path": "tool avatar",
+    "category": "tool / Sub Command",
+    "description": "使用者頭貼",
+    "usage": "/tool avatar [用戶]",
+    "arguments": [
+      {
+        "name": "用戶",
+        "description": "要查詢的成員/用戶"
+      }
+    ]
+  },
+  {
+    "path": "tool member-info",
+    "category": "tool / Sub Command",
+    "description": "查詢成員的詳細資訊",
+    "usage": "/tool member-info [用戶] [狀態]",
+    "arguments": [
+      {
+        "name": "用戶",
+        "description": "要查詢的成員"
+      },
+      {
+        "name": "狀態",
+        "description": "是否顯示成員狀態"
+      }
+    ]
+  },
+  {
+    "path": "tool id-lookup",
+    "category": "tool / Sub Command",
+    "description": "使用id查詢使用者/伺服器",
+    "usage": "/tool id-lookup <模式> <id>",
+    "arguments": [
+      {
+        "name": "模式",
+        "description": "查詢模式"
+      },
+      {
+        "name": "id",
+        "description": "使用者/伺服器id"
+      }
+    ]
+  },
+  {
+    "path": "tool role-info",
+    "category": "tool / Sub Command",
+    "description": "身分組資訊",
+    "usage": "/tool role-info <身分組>",
+    "arguments": [
+      {
+        "name": "身分組",
+        "description": "要查看的身分組"
+      }
+    ]
+  },
+  {
+    "path": "tool server-info",
+    "category": "tool / Sub Command",
+    "description": "伺服器資訊",
+    "usage": "/tool server-info",
+    "arguments": []
+  },
+  {
+    "path": "tool uuid-generator",
+    "category": "tool / Sub Command",
+    "description": "生成隨機的UUID",
+    "usage": "/tool uuid-generator",
+    "arguments": []
+  },
+  {
+    "path": "tool github",
+    "category": "tool / Sub Command",
+    "description": "查詢Github的使用者",
+    "usage": "/tool github <名稱>",
+    "arguments": [
+      {
+        "name": "名稱",
+        "description": "使用者名稱"
+      }
+    ]
+  },
+  {
+    "path": "tool gift-generator",
+    "category": "tool / Sub Command",
+    "description": "生成nitro的無效連結",
+    "usage": "/tool gift-generator",
+    "arguments": []
+  },
+  {
+    "path": "tool token-generator",
+    "category": "tool / Sub Command",
+    "description": "隨機生成token",
+    "usage": "/tool token-generator",
+    "arguments": []
+  },
+  {
+    "path": "tool mc-server-info",
+    "category": "tool / Sub Command",
+    "description": "查詢mc java伺服器資訊",
+    "usage": "/tool mc-server-info <版本> <ip>",
+    "arguments": [
+      {
+        "name": "版本",
+        "description": "版本java/bedrock"
+      },
+      {
+        "name": "ip",
+        "description": "伺服器ip"
+      }
+    ]
+  },
+  {
+    "path": "tool mc-player-uuid",
+    "category": "tool / Sub Command",
+    "description": "查詢mc玩家UUID",
+    "usage": "/tool mc-player-uuid <玩家>",
+    "arguments": [
+      {
+        "name": "玩家",
+        "description": "玩家id"
+      }
+    ]
+  },
+  {
+    "path": "tool mc-player-skin",
+    "category": "tool / Sub Command",
+    "description": "用Minecraft玩家名稱查詢id",
+    "usage": "/tool mc-player-skin <玩家>",
+    "arguments": [
+      {
+        "name": "玩家",
+        "description": "玩家id"
+      }
+    ]
+  },
+  {
+    "path": "tool embed",
+    "category": "tool / Sub Command",
+    "description": "自製嵌入訊息",
+    "usage": "/tool embed",
+    "arguments": []
+  },
+  {
+    "path": "manage purge",
+    "category": "manage / Sub Command",
+    "description": "一次性大量刪除訊息(14天內)",
+    "usage": "/manage purge <數量> [頻道]",
+    "arguments": [
+      {
+        "name": "數量",
+        "description": "訊息數量"
+      },
+      {
+        "name": "頻道",
+        "description": "指定刪除訊息之頻道"
+      }
+    ]
+  },
+  {
+    "path": "manage voice-move",
+    "category": "manage / Sub Command",
+    "description": "將所有語音成員移動到其他語音",
+    "usage": "/manage voice-move <頻道1> <頻道2>",
+    "arguments": [
+      {
+        "name": "頻道1",
+        "description": "要移動的頻道"
+      },
+      {
+        "name": "頻道2",
+        "description": "移動到這個頻道"
+      }
+    ]
+  },
+  {
+    "path": "manage role-button",
+    "category": "manage / Sub Command",
+    "description": "設定一個給予身分組的按鈕",
+    "usage": "/manage role-button <身分組>",
+    "arguments": [
+      {
+        "name": "身分組",
+        "description": "要給予的身分組"
+      }
+    ]
+  },
+  {
+    "path": "report",
+    "category": "指令",
+    "description": "回報機器人指令/系統/功能問題至後台",
+    "usage": "/report",
+    "arguments": []
+  },
+  {
+    "path": "bot-info",
+    "category": "指令",
+    "description": "喵喵的個人資訊與服務狀態",
+    "usage": "/bot-info",
+    "arguments": []
+  },
+  {
+    "path": "ping",
+    "category": "指令",
+    "description": "機器人的延遲",
+    "usage": "/ping",
+    "arguments": []
+  },
+  {
+    "path": "terms",
+    "category": "指令",
+    "description": "查看機器人的使用/隱私條款",
+    "usage": "/terms",
+    "arguments": []
+  },
+  {
+    "path": "post-button",
+    "category": "指令",
+    "description": "在此頻道設置一個貼文按鈕",
+    "usage": "/post-button <模式>",
+    "arguments": [
+      {
+        "name": "模式",
+        "description": "貼文模式"
+      }
+    ]
+  },
+  {
+    "path": "music history",
+    "category": "music / Sub Command",
+    "description": "顯示機器人播放過的音樂",
+    "usage": "/music history",
+    "arguments": []
+  },
+  {
+    "path": "music disconnect",
+    "category": "music / Sub Command",
+    "description": "讓機器人離開所在的語音頻道",
+    "usage": "/music disconnect",
+    "arguments": []
+  },
+  {
+    "path": "music play",
+    "category": "music / Sub Command",
+    "description": "使用機器人播放音樂",
+    "usage": "/music play <音樂> [自動更新]",
+    "arguments": [
+      {
+        "name": "音樂",
+        "description": "關鍵字/YouTube/SoundCloud/Spotify等連結"
+      },
+      {
+        "name": "自動更新",
+        "description": "是否發送更新訊息至指令文字頻道(預設否)"
+      }
+    ]
+  },
+  {
+    "path": "music presence-play",
+    "category": "music / Sub Command",
+    "description": "使用機器人播放目前狀態的音樂",
+    "usage": "/music presence-play [成員]",
+    "arguments": [
+      {
+        "name": "成員",
+        "description": "選擇成員"
+      }
+    ]
+  },
+  {
+    "path": "music volume",
+    "category": "music / Sub Command",
+    "description": "調整音量",
+    "usage": "/music volume <volume>",
+    "arguments": [
+      {
+        "name": "volume",
+        "description": "…"
+      }
+    ]
+  },
+  {
+    "path": "music queue",
+    "category": "music / Sub Command",
+    "description": "查看播放隊列",
+    "usage": "/music queue",
+    "arguments": []
+  },
+  {
+    "path": "music info",
+    "category": "music / Sub Command",
+    "description": "查看音樂系統的所有狀態",
+    "usage": "/music info",
+    "arguments": []
+  },
+  {
+    "path": "music current",
+    "category": "music / Sub Command",
+    "description": "查看目前正在播放的音樂",
+    "usage": "/music current",
+    "arguments": []
+  },
+  {
+    "path": "music skip",
+    "category": "music / Sub Command",
+    "description": "跳過當前歌曲",
+    "usage": "/music skip",
+    "arguments": []
+  },
+  {
+    "path": "music shuffle",
+    "category": "music / Sub Command",
+    "description": "歌曲隨機順序播放模式",
+    "usage": "/music shuffle",
+    "arguments": []
+  },
+  {
+    "path": "rank enable",
+    "category": "rank / Sub Command",
+    "description": "設置發送成員升等的訊息並啟用等級系統",
+    "usage": "/rank enable [頻道]",
+    "arguments": [
+      {
+        "name": "頻道",
+        "description": "要設置的頻道"
+      }
+    ]
+  },
+  {
+    "path": "rank disable",
+    "category": "rank / Sub Command",
+    "description": "移除等級頻道與所有資料",
+    "usage": "/rank disable",
+    "arguments": []
+  },
+  {
+    "path": "rank level",
+    "category": "rank / Sub Command",
+    "description": "rank等級",
+    "usage": "/rank level [成員]",
+    "arguments": [
+      {
+        "name": "成員",
+        "description": "要查詢的成員"
+      }
+    ]
+  },
+  {
+    "path": "rank leaderboard",
+    "category": "rank / Sub Command",
+    "description": "列出伺服器排名",
+    "usage": "/rank leaderboard [成員]",
+    "arguments": [
+      {
+        "name": "成員",
+        "description": "要查詢的成員"
+      }
+    ]
+  },
+  {
+    "path": "game 抽鬼牌-四人",
+    "category": "game / Sub Command",
+    "description": "玩抽鬼牌-四人遊戲",
+    "usage": "/game 抽鬼牌-四人 <玩家1> <玩家2> <玩家3>",
+    "arguments": [
+      {
+        "name": "玩家1",
+        "description": "玩家1"
+      },
+      {
+        "name": "玩家2",
+        "description": "玩家2"
+      },
+      {
+        "name": "玩家3",
+        "description": "玩家3"
+      }
+    ]
+  },
+  {
+    "path": "game 抽鬼牌-雙人",
+    "category": "game / Sub Command",
+    "description": "玩抽鬼牌-兩人遊戲",
+    "usage": "/game 抽鬼牌-雙人 <玩家>",
+    "arguments": [
+      {
+        "name": "玩家",
+        "description": "玩家(對手)"
+      }
+    ]
+  },
+  {
+    "path": "game 2048",
+    "category": "game / Sub Command",
+    "description": "開始遊玩2048",
+    "usage": "/game 2048",
+    "arguments": []
+  },
+  {
+    "path": "game popcat",
+    "category": "game / Sub Command",
+    "description": "就...一隻...popc...",
+    "usage": "/game popcat [模式]",
+    "arguments": [
+      {
+        "name": "模式",
+        "description": "單人/多人"
+      }
+    ]
+  },
+  {
+    "path": "game gays-core",
+    "category": "game / Sub Command",
+    "description": "使用嚴密的公式計算臭甲指數",
+    "usage": "/game gays-core [用戶]",
+    "arguments": [
+      {
+        "name": "用戶",
+        "description": "要計算的用戶"
+      }
+    ]
+  },
+  {
+    "path": "game femboy-score",
+    "category": "game / Sub Command",
+    "description": "使用嚴密的公式計算男娘指數",
+    "usage": "/game femboy-score [用戶]",
+    "arguments": [
+      {
+        "name": "用戶",
+        "description": "要計算的用戶"
+      }
+    ]
+  },
+  {
+    "path": "settings",
+    "category": "指令",
+    "description": "顯示伺服器的所有設置",
+    "usage": "/settings <系統>",
+    "arguments": [
+      {
+        "name": "系統",
+        "description": "要查看的系統"
+      }
+    ]
+  },
+  {
+    "path": "ticket default",
+    "category": "ticket / Sub Command",
+    "description": "設置預設的客服單按鈕",
+    "usage": "/ticket default [客服]",
+    "arguments": [
+      {
+        "name": "客服",
+        "description": "選擇可以存取客服單的身分組"
+      }
+    ]
+  },
+  {
+    "path": "ticket custom",
+    "category": "ticket / Sub Command",
+    "description": "設置自訂的客服單系統",
+    "usage": "/ticket custom <服務> [模式] [客服]",
+    "arguments": [
+      {
+        "name": "服務",
+        "description": "服務(多個服務請用半行逗號\",\"隔開且不接受空格"
+      },
+      {
+        "name": "模式",
+        "description": "按鈕或是選單"
+      },
+      {
+        "name": "客服",
+        "description": "選擇可以存取客服單的身分組"
+      }
+    ]
+  },
+  {
+    "path": "ticket close",
+    "category": "ticket / Sub Command",
+    "description": "直接關閉指定客服單",
+    "usage": "/ticket close [頻道]",
+    "arguments": [
+      {
+        "name": "頻道",
+        "description": "要關閉之客服單頻道"
+      }
+    ]
+  },
+  {
+    "path": "ticket delete",
+    "category": "ticket / Sub Command",
+    "description": "直接刪除指定客服單",
+    "usage": "/ticket delete [頻道]",
+    "arguments": [
+      {
+        "name": "頻道",
+        "description": "要刪除之客服單頻道"
+      }
+    ]
+  },
+  {
+    "path": "welcome disable",
+    "category": "welcome / Sub Command",
+    "description": "移除頻道",
+    "usage": "/welcome disable <模式>",
+    "arguments": [
+      {
+        "name": "模式",
+        "description": "要移除的模式"
+      }
+    ]
+  },
+  {
+    "path": "welcome enable",
+    "category": "welcome / Sub Command",
+    "description": "設置訊息頻道",
+    "usage": "/welcome enable <模式> [頻道]",
+    "arguments": [
+      {
+        "name": "模式",
+        "description": "要設置的模式"
+      },
+      {
+        "name": "頻道",
+        "description": "要設置的頻道"
+      }
+    ]
+  },
+  {
+    "path": "safety enable",
+    "category": "safety / Sub Command",
+    "description": "設置使用者加入觸發各項主動防禦的安全系統",
+    "usage": "/safety enable <模式> <防禦動作> [天數] [相似度] [限制次數]",
+    "arguments": [
+      {
+        "name": "模式",
+        "description": "安全模式"
+      },
+      {
+        "name": "防禦動作",
+        "description": "設定防禦動作"
+      },
+      {
+        "name": "天數",
+        "description": "限制天數(帳號時間限制必填)"
+      },
+      {
+        "name": "相似度",
+        "description": "帳號名稱相似度(小帳限制必填)"
+      },
+      {
+        "name": "限制次數",
+        "description": "帳號加入次數限制(加入次數限制必填)"
+      }
+    ]
+  },
+  {
+    "path": "safety disable",
+    "category": "safety / Sub Command",
+    "description": "取消使用主動防禦的安全系統",
+    "usage": "/safety disable <模式>",
+    "arguments": [
+      {
+        "name": "模式",
+        "description": "安全模式"
+      }
+    ]
+  },
+  {
+    "path": "safety log-channel",
+    "category": "safety / Sub Command",
+    "description": "設置主動防禦的安全系統的日誌頻道",
+    "usage": "/safety log-channel <頻道>",
+    "arguments": [
+      {
+        "name": "頻道",
+        "description": "日誌頻道"
+      }
+    ]
+  },
+  {
+    "path": "safety permissions",
+    "category": "safety / Sub Command",
+    "description": "查看機器人可管理的成員數量",
+    "usage": "/safety permissions",
+    "arguments": []
+  },
+  {
+    "path": "safety handle-blacklist",
+    "category": "safety / Sub Command",
+    "description": "掃描所有成員是否在黑名單中",
+    "usage": "/safety handle-blacklist <確認>",
+    "arguments": [
+      {
+        "name": "確認",
+        "description": "確認已理解掃描後將自動停權"
+      }
+    ]
+  },
+  {
+    "path": "globalblack help",
+    "category": "globalblack / Sub Command",
+    "description": "查看相關雲端黑名單之說明",
+    "usage": "/globalblack help",
+    "arguments": []
+  },
+  {
+    "path": "globalblack appeal",
+    "category": "globalblack / Sub Command",
+    "description": "申訴(原因請詳見說明)",
+    "usage": "/globalblack appeal <確認>",
+    "arguments": [
+      {
+        "name": "確認",
+        "description": "請確認是否已詳讀說明"
+      }
+    ]
+  },
+  {
+    "path": "globalblack report",
+    "category": "globalblack / Sub Command",
+    "description": "檢舉使用者(原因請詳見說明)",
+    "usage": "/globalblack report <使用者> <確認>",
+    "arguments": [
+      {
+        "name": "使用者",
+        "description": "要檢舉的使用者id"
+      },
+      {
+        "name": "確認",
+        "description": "請確認是否已詳讀說明"
+      }
+    ]
+  }
+]

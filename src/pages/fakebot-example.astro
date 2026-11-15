@@ -1,0 +1,181 @@
+---
+import SiteLayout from '../layouts/SiteLayout.astro';
+import SiteFooter from '../components/SiteFooter.astro';
+import pageStyles0 from '../styles/document.css?url';
+---
+<SiteLayout styles={[pageStyles0]} title="分身機器人開發文檔" description="小喵喵非常強大的分身機器人開發範例，不需要會寫程式也可以創建。">
+<header class="document-header">
+
+        <div class="container header-container">
+            <div class="logo">
+                <img src="/style/cat.png" alt="小喵喵 Logo" style="height: 40px; vertical-align: middle;">
+                <span style="margin-left: 8px; vertical-align: middle;">分身機器人文檔</span>
+            </div>
+            <button class="document-menu-toggle" type="button" aria-label="開啟章節選單" aria-controls="documentNav" aria-expanded="false">
+                <span></span><span></span><span></span>
+            </button>
+            <nav id="documentNav">
+                <ul>
+                    <li><a href="/">主頁面</a></li>
+                    <li><a href="/rpg-document.html">RPG開發文檔(Latest)</a></li>
+                    <li><a href="/fakebot-document.html">分身機器人開發文檔(Latest)</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero container">
+        <p>本頁面說明分身機器人簡易且開發者提供的範例。</p>
+    </section>
+
+    <section id="example" class="container">
+        <h2>Help程式範例(內建)</h2>
+        <div class="code-block">
+            <button class="copy-btn">複製</button>
+            <pre><code>// Provider: command_cat
+
+&#123;%help%&#125;</code></pre>
+        </div>
+
+            <h2>About程式範例(內建)</h2>
+            <div class="code-block">
+                <button class="copy-btn">複製</button>
+                <pre><code>// Provider: command_cat
+
+&#123;%about%&#125;</code></pre>
+            </div>
+
+                <h2>Meow程式範例(內建)</h2>
+                <div class="code-block">
+                    <button class="copy-btn">複製</button>
+                    <pre><code>// Provider: command_cat
+
+#load &lt;message&gt;
+begin;
+    username = message.username;
+    output &#123;'喵 你是**' + username + '**對吧?\n這是一個內建指令喔！'&#125;;
+end;</code></pre>
+                </div>
+
+                <h2>HttpCat程式範例</h2>
+                <div class="code-block">
+                    <button class="copy-btn">複製</button>
+                    <pre><code>// Provider: command_cat
+
+#load &lt;message&gt;
+begin;
+    msg = message.content;
+    ok_codes = [200, 201, 202, 203, 204, 205, 206,300, 301, 302, 303, 304, 305, 307, 308,400, 401, 402, 403, 404, 405, 406, 407, 408, 409, 410, 411, 412, 413, 414, 415, 416, 417, 418, 421, 422, 426, 429, 500, 501, 502, 503, 504, 505, 506, 507, 508, 510, 511];
+    if &#123;str.count&#123;msg ' '&#125; == 0&#125;;
+        output&#123;'請附帶一個http code'&#125;;
+    endif;
+    msg_list = str.split&#123;msg ' '&#125;;
+    code = list.get&#123;msg_list 1&#125;;
+    try;
+        code = turntype&#123;code int&#125;;
+    except;
+        output&#123;'附帶的code必須為整數'&#125;;
+    endtry;
+    test = list.count&#123;ok_codes code&#125;;
+    if &#123;test == 0&#125;;
+        code = 404;
+    endif;
+    output&#123;'https://http.cat/' + code&#125;;
+end;</code></pre>
+                </div>
+
+                <h2>HttpDog程式範例</h2>
+                <div class="code-block">
+                    <button class="copy-btn">複製</button>
+                    <pre><code>// Provider: creeperdev.me
+
+#load &lt;message&gt;
+begin;
+    msg = message.content;
+    if &#123;str.count&#123;msg ' '&#125; == 0&#125;;
+        output&#123;'請附帶一個http code'&#125;;
+    endif;
+    msg_list = str.split&#123;msg ' '&#125;;
+    code = list.get&#123;msg_list 1&#125;;
+    try;
+        code = turntype&#123;code int&#125;;
+    except;
+        output&#123;'附帶的code必須為整數'&#125;;
+    endtry;
+    output&#123;'https://http.dog/' + code + '.jpg'&#125;;
+end;</code></pre>
+                </div>
+                <h2>損失函式程式範例</h2>
+                <div class="code-block">
+                    <pre><code>// Provider: command_cat
+        
+#load &lt;message&gt;
+func calculate_mse&#123;y_true y_pred&#125;;
+    error =  y_true - y_pred;
+    result = error * error;
+    sendback&#123;result&#125;;
+endfunc;
+func calculate_msa&#123;y_true y_pred&#125;;
+    result =  y_pred - y_true;
+    sendback&#123;abs&#123;result&#125;&#125;;
+endfunc;
+begin;
+    msg = message.content;
+    msg_list = turntype&#123;msg list&#125;;
+    count = list.count&#123;msg_list " "&#125;;
+    if &#123;count != 2&#125;;
+        output&#123;"找不到空格隔開的兩個值"&#125;;
+    else;
+        splited = str.split&#123;msg ' '&#125;;
+        target = list.get&#123;splited 1&#125;;
+        guess = list.get&#123;splited 2&#125;;
+    endif;
+    try;
+        target = turntype&#123;target float&#125;;
+        guess = turntype&#123;guess float&#125;;
+     except;
+         output&#123;'兩值須為數字'&#125;;
+     endtry;
+     try;
+        mseloss = call calculate_mse&#123;target guess&#125;;
+        msaloss = call calculate_msa&#123;target guess&#125;;
+        output&#123;target " 與 " guess " 進行計算\n損失值：" mseloss "\n平方損失值：" msaloss&#125;;
+    except &#123;error&#125;;
+       output&#123;"計算時出現錯誤\n以下為錯誤訊息\n" + error&#125;;
+    endtry;
+end;</code></pre>
+                </div>
+                <h2>許願程式範例</h2>
+                <div class="code-block">
+                    <pre><code>// Provider: lmr0811
+        
+#load &lt;message&gt;
+#load &lt;time&gt;
+begin;
+    user = message.username;
+    status_list = ["大吉","中吉","小吉","末吉","大凶","小兇","Skill Issue:skull:","User Issue:skull:","邏輯崩潰(?","通靈失敗(?"];
+    msg = ":crystal_ball: 正在讀取 ";
+    msg = msg + user + " 的靈魂數據...\n▓▓▓▓▓▓▓▓▓▓▓";
+    wait&#123;0.5&#125;;
+    res_temp = list.random&#123;status_list 1&#125;;
+    res = list.get&#123;res_temp 0&#125;;
+    final_msg = msg;
+    final_msg = final_msg + " 100%\n\n";
+    final_msg = final_msg + ":sparkles: 診斷結果：";
+    final_msg = final_msg + res;
+    final_msg = final_msg + "\n:alarm_clock: 鑑定時間：";
+    final_msg = final_msg + time.asctime;
+    output &#123;final_msg&#125;;
+end;</code></pre>
+                </div>
+            </section>
+
+
+            <section id="invite" class="cta">
+                <h2>看完了嗎?</h2>
+                <a class="btn btn-primary" href="/">回到主頁</a>
+            </section>
+
+
+            <SiteFooter />
+</SiteLayout>
