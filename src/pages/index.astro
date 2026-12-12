@@ -1,24 +1,41 @@
 ---
-import SiteLayout from '../layouts/SiteLayout.astro';
-import SiteFooter from '../components/SiteFooter.astro';
-import pageStyles0 from '../styles/feedback.css?url';
-import { inviteUrl } from '../lib/site';
+import SiteLayout from "../layouts/SiteLayout.astro";
+import SiteFooter from "../components/SiteFooter.astro";
+import pageStyles0 from "../styles/feedback.css?url";
+import { inviteUrl } from "../lib/site";
 
 const communityWidgets = [
-  { title: '小喵喵機器人資訊', src: 'https://dctw.xyz/widget/b/1144161789832069141?theme=light' },
-  { title: '小喵喵社群資訊', src: 'https://dctw.xyz/widget/s/1061475265924038758?theme=light' },
+  {
+    title: "小喵喵機器人資訊",
+    src: "https://dctw.xyz/widget/b/1144161789832069141?theme=light",
+  },
+  {
+    title: "小喵喵社群資訊",
+    src: "https://dctw.xyz/widget/s/1061475265924038758?theme=light",
+  },
 ];
 ---
-<SiteLayout styles={[pageStyles0]} title="小喵喵｜Discord Bot" description="小喵喵是一款簡單、實用的 Discord 多功能機器人，提供管理、安全、音樂、客服單與 RPG 等功能。">
-<header class="site-header">
+
+<SiteLayout
+  styles={[pageStyles0]}
+  title="小喵喵｜Discord Bot"
+  description="小喵喵是一款簡單、實用的 Discord 多功能機器人，提供管理、安全、音樂、客服單與 RPG 等功能。"
+>
+  <header class="site-header">
+    <meta charset="utf-8" />
     <div class="container header-container">
       <a class="logo" href="#">
-        <img src="/style/cat.png" alt="小喵喵">
+        <img src="/img/cat-christmas.png" alt="小喵喵" />
         <span>小喵喵</span>
       </a>
 
-
-      <button class="menu-toggle" id="menuToggle" aria-label="開啟選單" aria-controls="mainNav" aria-expanded="false">
+      <button
+        class="menu-toggle"
+        id="menuToggle"
+        aria-label="開啟選單"
+        aria-controls="mainNav"
+        aria-expanded="false"
+      >
         <span></span>
         <span></span>
         <span></span>
@@ -31,7 +48,9 @@ const communityWidgets = [
         <a href="/bot-terms.html">條款政策</a>
         <a href="/rpg-document.html">RPG 文檔</a>
         <!-- <a href="/fakebot-document.html">分身機器人</a>s -->
-        <a class="nav-invite" href="#invite">邀請小喵喵</a>
+        <a class="nav-invite" href="#invite">
+          邀請小喵喵
+        </a>
       </nav>
     </div>
   </header>
@@ -41,16 +60,27 @@ const communityWidgets = [
       <div class="container hero-container">
         <div class="hero-content">
           <span class="eyebrow">Discord 多功能機器人</span>
-          <h1>讓你的伺服器，<br><span>簡單一點。</span></h1>
-          <p>小喵喵提供管理、安全、音樂、客服單與 RPG 等功能，把常用工具放在一個地方。</p>
+          <h1>
+            讓你的伺服器，
+            <br />
+            <span>簡單一點。</span>
+          </h1>
+          <p>
+            小喵喵提供管理、安全、音樂、客服單與 RPG
+            等功能，把常用工具放在一個地方。
+          </p>
 
           <div class="hero-actions">
-            <a class="btn btn-primary" href={inviteUrl}>邀請小喵喵</a>
-            <a class="btn btn-secondary" href="#features">看看功能</a>
+            <a class="btn btn-primary" href={inviteUrl}>
+              邀請小喵喵
+            </a>
+            <a class="btn btn-secondary" href="#features">
+              看看功能
+            </a>
           </div>
         </div>
         <div class="hero-media" aria-hidden="true">
-          <img src="/style/cat.png" alt="">
+          <img src="/img/cat-christmas.png" alt="" />
         </div>
       </div>
     </section>
@@ -76,12 +106,16 @@ const communityWidgets = [
       <div class="container server-widgets">
         {communityWidgets.map(({ title, src }) => (
           <figure class="server-widget">
-            <iframe src={src} title={title} loading="lazy" scrolling="no"></iframe>
+            <iframe
+              src={src}
+              title={title}
+              loading="lazy"
+              scrolling="no"
+            ></iframe>
           </figure>
         ))}
       </div>
     </section>
-
 
     <section id="features" class="section">
       <div class="container">
@@ -95,7 +129,9 @@ const communityWidgets = [
           <article class="feature-card">
             <div class="feature-icon">01</div>
             <h3>音樂系統</h3>
-            <p>支援 YouTube、Spotify、SoundCloud 等來源，享受輕鬆的語音頻道體驗。</p>
+            <p>
+              支援 YouTube、Spotify、SoundCloud 等來源，享受輕鬆的語音頻道體驗。
+            </p>
           </article>
 
           <article class="feature-card">
@@ -139,8 +175,64 @@ const communityWidgets = [
             <div class="feature-icon">08</div>
             <div>
               <h3>RPG 多人遊戲</h3>
-              <p>與其他玩家一起遊玩的文字 RPG，玩膩了也可以透過開發文檔自行製作模組。</p>
+              <p>
+                與其他玩家一起遊玩的文字
+                RPG，玩膩了也可以透過開發文檔自行製作模組。
+              </p>
               <a href="/rpg-document.html">查看 RPG 開發文檔 →</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="repositories" class="section">
+      <div class="container">
+        <div class="section-heading">
+          <span class="eyebrow">REPOS</span>
+          <h2>更多開源專案</h2>
+          <p>我們還打造了下面這些酷東西。</p>
+        </div>
+
+        <div class="repository-grid">
+          <article class="repository-card">
+            <img class="repository-icon" src="/img/cat-christmas.png" alt="" loading="lazy">
+            <div>
+              <h3>Discordpy Music</h3>
+              <p>
+                discord.py與lava-lyra使用Lavalink製作的音樂機器人。
+              </p>
+              <a href="https://github.com/littlecommandcat/Discordpy-Music">查看專案 →</a>
+            </div>
+          </article>
+          <article class="repository-card">
+            <img class="repository-icon" src="https://avatars.githubusercontent.com/u/339559526?s=200&v=4" alt="" loading="lazy">
+            <div>
+              <h3>Golalink</h3>
+              <p>
+                兼容Lavalink的新型Golang所編寫的音樂串流伺服器。
+              </p>
+              <a href="https://github.com/Golalink-Devs/Golalink">查看專案 →</a>
+            </div>
+          </article>
+          <article class="repository-card">
+            <img class="repository-icon" src="https://avatars.githubusercontent.com/u/339559526?s=200&v=4" alt="" loading="lazy">
+            <div>
+              <h3>LavaProxy</h3>
+              <p>
+                兼容Lavalink、Nodelink與Golalink的分流代理，可多人使用不同密碼連線。
+              </p>
+              <a href="https://github.com/Golalink-Devs/LavaProxy">查看專案 →</a>
+            </div>
+          </article>
+          <article class="repository-card">
+            <img class="repository-icon" src="https://avatars.githubusercontent.com/u/359196406?s=200&v=4" alt="" loading="lazy">
+            <div>
+              <h3>臺灣儀表板</h3>
+              <p>
+                整合全臺政府開放資料，即時呈現全臺各縣市的生活、環境與防災資訊。
+              </p>
+              <a href="https://github.com/dashboard-tw/Taiwan-Dashboard">查看專案 →</a>
             </div>
           </article>
         </div>
@@ -155,18 +247,22 @@ const communityWidgets = [
         </div>
 
         <div class="feedback-slider">
-          <button class="feedback-arrow feedback-prev" type="button" aria-label="上一則">
+          <button
+            class="feedback-arrow feedback-prev"
+            type="button"
+            aria-label="上一則"
+          >
             ‹
           </button>
 
           <div class="feedback-grid" id="feedbackGrid">
-
             <article class="feedback-card">
               <div class="feedback-top">
                 <div class="avatar">
                   <img
-                    src="https://images-ext-1.discordapp.net/external/4PorktiHGBmKQOGruqdkGqk87f3igFtTkM14SnPvnps/%3Fsize%3D1024/https/cdn.discordapp.com/avatars/1340225178118000662/25836aeee5f87aa76a427d06342e6420.png?format=webp&quality=lossless"
-                    alt="使用者頭像">
+                    src="https://creeperdev.me/assets/img/avatar.png"
+                    alt="使用者頭像"
+                  />
                 </div>
                 <div>
                   <strong>creeperdev.me</strong>
@@ -181,8 +277,9 @@ const communityWidgets = [
               <div class="feedback-top">
                 <div class="avatar">
                   <img
-                    src="https://images-ext-1.discordapp.net/external/-4fIVZwsuBxIRwLXqI_TkK-kMmHQayVOnKsjU_uP71k/%3Fsize%3D1024/https/cdn.discordapp.com/avatars/964849855396741130/2c8fe38b969f480d52d789b4180abd3e.png?format=webp&quality=lossless"
-                    alt="使用者頭像">
+                    src="https://nyanko.host/_astro/kusanagi.Ce7JeO_b_Z1kgp66.webp"
+                    alt="使用者頭像"
+                  />
                 </div>
                 <div>
                   <strong>kusanagi_akane</strong>
@@ -197,8 +294,9 @@ const communityWidgets = [
               <div class="feedback-top">
                 <div class="avatar">
                   <img
-                    src="https://images-ext-1.discordapp.net/external/2IodCbqxaSbYbit3bhqvq7t9Uc3GHZZKcQO2Nq4dFlE/%3Fsize%3D1024/https/cdn.discordapp.com/avatars/1117757230129889351/1f05686b1ae85751c6f5c4ebeae7b10c.png?format=webp&quality=lossless"
-                    alt="使用者頭像">
+                    src="https://avatars.githubusercontent.com/u/152625085"
+                    alt="使用者頭像"
+                  />
                 </div>
                 <div>
                   <strong>co2_tw</strong>
@@ -206,7 +304,10 @@ const communityWidgets = [
                 </div>
               </div>
 
-              <p>這款 Discord機器人解決了我好多平常管理伺服器的煩惱，真的是幫大忙了！</p>
+              <p>
+                這款
+                Discord機器人解決了我好多平常管理伺服器的煩惱，真的是幫大忙了！
+              </p>
             </article>
 
             <article class="feedback-card">
@@ -214,7 +315,8 @@ const communityWidgets = [
                 <div class="avatar">
                   <img
                     src="https://images-ext-1.discordapp.net/external/bJFIYJO_eOxHP-26ZZ0p_cgpztaC8VW1fDiTHQhtWEg/%3Fsize%3D1024/https/cdn.discordapp.com/avatars/1070621326148112435/2c8a31f57cc2083783dcec895f3a98fa.png?format=webp&quality=lossless"
-                    alt="使用者頭像">
+                    alt="使用者頭像"
+                  />
                 </div>
                 <div>
                   <strong>oui_lonely_xl</strong>
@@ -230,7 +332,8 @@ const communityWidgets = [
                 <div class="avatar">
                   <img
                     src="https://images-ext-1.discordapp.net/external/Plsk0BloXTC4nSVth_mk3Bjb8BTSyLqOHTsC2wMHP4w/%3Fsize%3D1024/https/cdn.discordapp.com/avatars/852006773854306304/fcda7961605857bcb6edc3b45742f27b.png?format=webp&quality=lossless"
-                    alt="使用者頭像">
+                    alt="使用者頭像"
+                  />
                 </div>
                 <div>
                   <strong>onion.tw</strong>
@@ -245,12 +348,13 @@ const communityWidgets = [
               <div class="feedback-top">
                 <div class="avatar">
                   <img
-                    src="https://images-ext-1.discordapp.net/external/r7lmgTbBTED7C5vQohZZR7ZNhlxGXIi2_ipp4VvIlsY/%3Fsize%3D1024/https/cdn.discordapp.com/avatars/849221915856207895/63645f024b61b9c5e4445033ca82c15c.png?format=webp&quality=lossless"
-                    alt="使用者頭像">
+                    src="https://avianjay.sbs/favicon.ico"
+                    alt="使用者頭像"
+                  />
                 </div>
                 <div>
                   <strong>nicko9487</strong>
-                  <span>Yee開發者(自稱馬眼破壞者)</span>
+                  <span>Yee開發者(自稱皮眼破壞者)</span>
                 </div>
               </div>
 
@@ -261,8 +365,9 @@ const communityWidgets = [
               <div class="feedback-top">
                 <div class="avatar">
                   <img
-                    src="https://images-ext-1.discordapp.net/external/orLZLuwyfIE5zKvseJQNLR4tysZvetoLhujBBfCiJBs/%3Fsize%3D1024/https/cdn.discordapp.com/avatars/747071881169076264/14e6d55a15ace212ff8dd48ce122ae23.png?format=webp&quality=lossless"
-                    alt="使用者頭像">
+                    src="https://kevin.com.tw/upload/kevin.png"
+                    alt="使用者頭像"
+                  />
                 </div>
                 <div>
                   <strong>krick_tw</strong>
@@ -270,12 +375,17 @@ const communityWidgets = [
                 </div>
               </div>
 
-              <p>這機器人好用到我想幫開發者報名選美，順便逼他穿女裝！(永支永支</p>
+              <p>
+                這機器人好用到我想幫開發者報名選美，順便逼他穿女裝！(永支永支
+              </p>
             </article>
-
           </div>
 
-          <button class="feedback-arrow feedback-next" type="button" aria-label="下一則">
+          <button
+            class="feedback-arrow feedback-next"
+            type="button"
+            aria-label="下一則"
+          >
             ›
           </button>
         </div>
@@ -289,7 +399,6 @@ const communityWidgets = [
       </div>
     </section>
 
-
     <section id="communities" class="section communities-section">
       <div class="container">
         <div class="section-heading">
@@ -298,77 +407,135 @@ const communityWidgets = [
         </div>
 
         <div class="community-grid">
-
-          <a class="community-card" href="https://discord.gg/2hMVBxuBrQ" target="_blank" rel="noopener">
+          <a
+            class="community-card"
+            href="https://discord.gg/2hMVBxuBrQ"
+            target="_blank"
+            rel="noopener"
+          >
             <div class="community-avatar">
               <img
                 src="https://images-ext-1.discordapp.net/external/OgGgU-VohPA0neVQGMlhp8_g4aHBS8RUyHo3u4w75Jk/%3Fsize%3D1024/https/cdn.discordapp.com/icons/1061475265924038758/1fe6fd62166ff9bd236833609f9b776d.png?format=webp&quality=lossless"
-                alt="喵喵的窩">
+                alt="喵喵的窩"
+              />
             </div>
 
             <strong>喵喵的窩</strong>
             <span class="community-count">1000+ 成員</span>
-            <span class="community-online" data-guild-id="1061475265924038758">載入中…</span>
+            <span class="community-online" data-guild-id="1061475265924038758">
+              載入中…
+            </span>
           </a>
 
-          <a class="community-card" href="https://discord.gg/earthonlinetw" target="_blank" rel="noopener">
+          <a
+            class="community-card"
+            href="https://discord.gg/earthonlinetw"
+            target="_blank"
+            rel="noopener"
+          >
             <div class="community-avatar">
               <img
-                src="https://images-ext-1.discordapp.net/external/r5UokAnyCgdHQjRKCJKeNq0rptTIXwhKZH1-Bic_9yM/%3Fsize%3D1024/https/cdn.discordapp.com/icons/1417448842223161446/e5c598715ef9947666d8628e6521dc6b.png?format=webp&quality=lossless"
-                alt="地球 Online 台服玩家交流區">
+                src="https://cdn.discordapp.com/icons/1417448842223161446/bca4e8bcbafa935dbffefcfeaaa95925.png?size=256"
+                alt="地球 Online 台服玩家交流區"
+              />
             </div>
             <strong>地球 Online 台服玩家交流區</strong>
             <span class="community-count">23000+成員</span>
-            <span class="community-online" data-guild-id="1417448842223161446">載入中…</span>
+            <span class="community-online" data-guild-id="1417448842223161446">
+              載入中…
+            </span>
           </a>
 
-          <a class="community-card" href="https://dctw.xyz/support" target="_blank" rel="noopener">
+          <a
+            class="community-card"
+            href="https://dctw.xyz/support"
+            target="_blank"
+            rel="noopener"
+          >
             <div class="community-avatar">
-              <img src="https://dctw.xyz/icon.png" alt="DCTW 官方支援社群">
+              <img src="https://dctw.xyz/icon.png" alt="DCTW 官方支援社群" />
             </div>
             <strong>DCTW 官方支援社群</strong>
             <span class="community-count">800+成員</span>
-            <span class="community-online" data-guild-id="1409823952250998796">載入中…</span>
+            <span class="community-online" data-guild-id="1409823952250998796">
+              載入中…
+            </span>
           </a>
 
-          <a class="community-card" href="https://dctw.xyz/invite/s/1028557693801209871/" target="_blank"
-            rel="noopener">
+          <a
+            class="community-card"
+            href="https://dctw.xyz/invite/s/1028557693801209871/"
+            target="_blank"
+            rel="noopener"
+          >
             <div class="community-avatar">
-              <img src="https://bot.taicoolah.com/icon.png" alt="Task Manager 官方支援社群">
+              <img
+                src="https://tm.kusana.tech/media/taskmanager-logo.png"
+                alt="Task Manager 官方支援社群"
+              />
             </div>
             <strong>Task Manager 官方支援社群</strong>
             <span class="community-count">1500+成員</span>
-            <span class="community-online" data-guild-id="1028557693801209871">載入中…</span>
+            <span class="community-online" data-guild-id="1028557693801209871">
+              載入中…
+            </span>
           </a>
 
-          <a class="community-card" href="https://discord.gg/Ba6kejMJ6N" target="_blank" rel="noopener">
+          <a
+            class="community-card"
+            href="https://discord.gg/Ba6kejMJ6N"
+            target="_blank"
+            rel="noopener"
+          >
             <div class="community-avatar">
-              <img src="https://cathome.shop/bot/photo/icon-160.webp" alt="貓貓的家">
+              <img
+                src="https://cathome.shop/bot/photo/icon-160.webp"
+                alt="貓貓的家"
+              />
             </div>
             <strong>貓貓的家</strong>
             <span class="community-count">2500+成員</span>
-            <span class="community-online" data-guild-id="1284020799216422934">載入中…</span>
+            <span class="community-online" data-guild-id="1284020799216422934">
+              載入中…
+            </span>
           </a>
 
-          <a class="community-card" href="https://discord.gg/xNFpR9PgSP" target="_blank" rel="noopener">
+          <a
+            class="community-card"
+            href="https://discord.gg/xNFpR9PgSP"
+            target="_blank"
+            rel="noopener"
+          >
             <div class="community-avatar">
-              <img src="https://cdn.discordapp.com/icons/1250867666865098833/be5561da60e5460984966b2c8abb4164.png"
-                alt="Frog Community">
+              <img
+                src="https://cdn.discordapp.com/icons/1250867666865098833/be5561da60e5460984966b2c8abb4164.png"
+                alt="Frog Community"
+              />
             </div>
             <strong>Frog Community</strong>
             <span class="community-count">700+成員</span>
-            <span class="community-online" data-guild-id="1250867666865098833">載入中…</span>
+            <span class="community-online" data-guild-id="1250867666865098833">
+              載入中…
+            </span>
           </a>
 
-          <a class="community-card" href="https://discord.gg/nNn8GsF5bA" target="_blank" rel="noopener">
+          <a
+            class="community-card"
+            href="https://discord.gg/nNn8GsF5bA"
+            target="_blank"
+            rel="noopener"
+          >
             <div class="community-avatar">
               <img
                 src="https://cdn.discordapp.com/icons/1378966069456408657/0b0e37d89afdfd18fab7926276b885b7.png?size=1024"
-                alt="柚子廚銀扒群">
+                alt="柚子廚銀扒群"
+              />
             </div>
             <strong>柚子廚銀趴群</strong>
             <span class="community-count">1300+成員</span>
-            <span class="community-online" data-guild-id="1378966069456408657">載入中…</span>
+            <span class="community-online" data-guild-id="1378966069456408657">
+              載入中…
+            </span>
           </a>
 
           <!-- modal card -->
@@ -381,7 +548,6 @@ const communityWidgets = [
               <strong>Frog Community</strong>
             <span>300+成員</span>
           </a> -->
-
         </div>
       </div>
     </section>
@@ -396,15 +562,20 @@ const communityWidgets = [
         <div class="discord-widget">
           <div class="discord-widget-info" role="status">
             <span class="widget-dot" data-widget-dot aria-hidden="true"></span>
-            <span class="widget-label" data-widget-name>Discord 支援社群</span>
-            <span class="widget-online" data-guild-id="1061475265924038758">載入中…</span>
+            <span class="widget-label" data-widget-name>
+              Discord 支援社群
+            </span>
+            <span class="widget-online" data-guild-id="1061475265924038758">
+              載入中…
+            </span>
           </div>
           <iframe
             src="https://discord.com/widget?id=1061475265924038758&theme=light"
             title="Discord 支援社群"
             loading="lazy"
             scrolling="no"
-            sandbox="allow-popups allow-popups-to-escape-sandbox allow-same-origin allow-scripts">
+            sandbox="allow-popups allow-popups-to-escape-sandbox allow-same-origin allow-scripts"
+          >
           </iframe>
         </div>
       </div>
@@ -437,6 +608,6 @@ const communityWidgets = [
 </SiteLayout>
 
 <script>
-  import '../scripts/feedback';
-  import '../scripts/widgets';
+  import "../scripts/feedback";
+  import "../scripts/widgets";
 </script>

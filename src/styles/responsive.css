@@ -65,6 +65,7 @@ body {
 
 .btn-secondary,
 .feature-card,
+.repository-card,
 .feedback-card,
 .feedback-note,
 .invite-box {
@@ -85,23 +86,26 @@ body {
   border: 1px solid var(--border);
 }
 
-.feature-icon {
+.feature-icon,
+.repository-icon {
   border-color: var(--surface-hover);
 }
 
-.feature-card:nth-child(3n + 2) .feature-icon {
+.feature-card:nth-child(3n + 2) .feature-icon,
+.repository-card:nth-child(3n + 2) .repository-icon {
   color: var(--accent-warm);
   border-color: rgba(240, 138, 116, .38);
 }
 
-.feature-card:nth-child(3n) .feature-icon {
+.feature-card:nth-child(3n) .feature-icon,
+.repository-card:nth-child(3n) .repository-icon {
   color: var(--accent-gold);
   border-color: rgba(216, 173, 88, .38);
 }
 
 .avatar {
   background-color: var(--surface-hover);
-  background-image: url("/style/cat.png");
+  background-image: url("/img/cat-christmas.png");
   background-position: center;
   background-size: cover;
 }
@@ -357,7 +361,8 @@ table::-webkit-scrollbar-thumb {
     padding: 68px 0;
   }
 
-  .feature-card {
+  .feature-card,
+  .repository-card {
     min-height: 0;
     padding: 22px;
   }

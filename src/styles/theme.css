@@ -46,7 +46,7 @@ html body { background: linear-gradient(#eaf5ff, #f7faff 22rem); }
 .section-heading h2 { font-size: clamp(1.3rem, 3vw, 1.75rem); }
 .eyebrow { color: var(--accent); margin-bottom: .45rem; }
 .stats, .community, .community-grid { background: transparent; }
-.stat, .feature-card, .feedback-card, a.community-card, .server-widget, .discord-widget, .invite-box,
+.stat, .feature-card, .repository-card, .feedback-card, a.community-card, .server-widget, .discord-widget, .invite-box,
 .command-search, article.command-card, .terms-card, .code-block, .command-footer-box {
   background: var(--surface);
   border: 1px solid var(--border);
@@ -54,10 +54,10 @@ html body { background: linear-gradient(#eaf5ff, #f7faff 22rem); }
   box-shadow: var(--shadow);
   color: var(--text);
 }
-.feature-card, .invite-box, .command-footer-box { padding: clamp(1rem, 4vw, 1.75rem); }
+.feature-card, .repository-card, .invite-box, .command-footer-box { padding: clamp(1rem, 4vw, 1.75rem); }
 
 /* Lift visual panels without moving their layout containers. */
-:is(.hero-media img, .error-img, .stat, .feature-card, .feedback-card, .community-card, .server-widget,
+:is(.hero-media img, .error-img, .stat, .feature-card, .repository-card, .feedback-card, .community-card, .server-widget,
     .discord-widget, .invite-box, .command-search, .command-card, .command-footer-box, .terms-card,
     .code-block, .warning-card, .generator-container) {
   transition: translate .2s ease, box-shadow .2s ease, border-color .2s ease, background-color .2s ease;
@@ -93,7 +93,7 @@ button.feedback-arrow:hover, button.copy-command:hover, button.copy-btn:hover {
 }
 button.feedback-dot { background: var(--border-strong); }
 button.feedback-dot.active { background: var(--accent); }
-.avatar { background-image: url('/style/cat.png'); }
+.avatar { background-image: url('/img/cat-christmas.png'); }
 .command-search { padding: 1rem; text-align: left; }
 .command-search label { display: block; margin-bottom: .4rem; color: var(--text-soft); font-weight: 600; }
 .command-search input {
