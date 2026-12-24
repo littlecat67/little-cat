@@ -12,26 +12,26 @@
 
 ## 指令
 
-### /安全系統 設置
+### /safety enable
 
 為此伺服器啟用選定的安全防護功能。
 
-### /安全系統 移除
+### /safety disable
 
 為此伺服器停用選定的安全防護功能。
 
-### /安全系統 掃描成員
+### /safety scan-member
 
 掃描成員是否符合需要安全處理的條件。
 
-### /安全系統 日誌頻道
+### /safety log-channel
 
 設定安全系統記錄使用的頻道。
 
-### /安全系統 掃描權限
+### /safety scan-permissions
 
 檢查機器人是否擁有安全掃描所需的權限。
 
-### /安全系統 處理雲端黑單
+### /safety handle-globalblacklist
 
 設定如何處理雲端黑名單中的使用者。

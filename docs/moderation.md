@@ -4,14 +4,14 @@
 
 ## 指令
 
-### /管理工具 大量刪除
+### /moderation purge-messages
 
 從頻道移除不需要的訊息。
 
-### /管理工具 身分組按鈕
+### /moderation role-button
 
 建立可將身分組指派給成員的按鈕。
 
-### /管理工具 語音移動
+### /moderation move-voice-members
 
 將成員移動至其他語音頻道。

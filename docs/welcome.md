@@ -4,10 +4,10 @@
 
 ## 指令
 
-### /歡迎系統 設置
+### /welcome-system enable
 
 啟用自動歡迎訊息系統。
 
-### /歡迎系統 移除
+### /welcome-system disable
 
 停用自動歡迎訊息系統。

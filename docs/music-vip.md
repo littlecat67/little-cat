@@ -4,13 +4,13 @@
 
 ## 指令
 
-### /高級音樂 儲存歌單
+### /music-vip save-playlist
 
 儲存音樂播放清單，方便日後再次使用。
 
 使用方式：
 
-/高級音樂 儲存歌單
+/music-vip save-playlist
 
 ## 注意事項
 

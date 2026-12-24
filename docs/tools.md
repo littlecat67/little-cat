@@ -4,64 +4,64 @@
 
 ## 使用者相關
 
-### /小工具 頭貼
+### /tools avatar
 
 查看並下載使用者的頭貼。
 
-### /小工具 成員資訊
+### /tools member-info
 
 查看伺服器成員的詳細資訊。
 
-### /小工具 邀請數
+### /tools invite-count
 
 查看成員邀請的使用者數量。
 
-### /小工具 id搜尋器
+### /tools id-lookup
 
 使用使用者或伺服器 ID 查詢詳細資訊。
 
-### /小工具 github
+### /tools github
 
 查詢 GitHub 的使用者。
 
 ## 伺服器相關
 
-### /小工具 伺服器資訊
+### /tools server-info
 
 查看目前伺服器的詳細資訊。
 
-### /小工具 身分組資訊
+### /tools role-info
 
 查看伺服器身分組的詳細資訊。
 
 ## Minecraft
 
-### /小工具 mc玩家skin
+### /tools mcplayer-skin
 
 查看 Minecraft 玩家的皮膚。
 
-### /小工具 mc玩家uuid
+### /tools mcplayer-uuid
 
 查詢 Minecraft 玩家的 UUID。
 
-### /小工具 mc伺服器資訊
+### /tools mcserver-info
 
 查看 Minecraft 伺服器的詳細資訊。
 
 ## 產生器
 
-### /小工具 嵌入訊息
+### /tools embed-message
 
 建立並發布自訂嵌入訊息。
 
-### /小工具 uuid生成器
+### /tools uuid-generator
 
 產生可供一般使用的隨機 UUID。
 
-### /小工具 token生成器
+### /tools token-generator
 
 產生支援功能所需的安全 Token。
 
-### /小工具 gift生成器
+### /tools gift-generator
 
 產生支援功能所需的獎勵代碼。

@@ -18,31 +18,31 @@
 
 範例：
 
-/help <音樂系統 播放>
+/help <music play>
 
 查看音樂播放功能的使用方式。
 
-### /botinfo 機器人資訊
+### /botinfo
 
 查看小喵喵的詳細資訊，例如目前服務的伺服器數量與使用者數量。
 
-### /ping 延遲
+### /latency
 
 查看機器人目前回應的延遲。
 
-### /settings 設置顯示
+### /settings
 
 查看並設定此伺服器的機器人功能。
 
-### /terms 條款
+### /terms
 
 查看機器人的使用條款與規範。
 
-### /report 問題回報
+### /report
 
 回報問題或機器人的異常行為。
 
-### /post-button 貼文按鈕
+### /post-button
 
 在頻道發布互動按鈕。
 

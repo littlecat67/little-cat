@@ -11,22 +11,22 @@
 
 ## 指令
 
-### /等級系統 設置
+### /leveling enable
 
 為此伺服器啟用等級與經驗值系統。
 
-### /等級系統 移除
+### /leveling disable
 
 為此伺服器停用等級與經驗值系統。
 
-### /等級系統 排名
+### /leveling leaderboard
 
 查看依成員經驗值排列的伺服器排行榜。
 
-### /等級系統 等級
+### /leveling level
 
 查看等級相關資訊。
 
 使用方式：
 
-/等級系統 等級
+/leveling level
