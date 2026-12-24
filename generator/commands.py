@@ -10,13 +10,21 @@ ROOT = Path(__file__).resolve().parents[1]
 
 # Edit by GPT from html to astro
 
+
+def display_name(option):
+    """指令／子指令名稱優先取 en-US 在地化名稱，讓輸出的 path 與 usage
+    和文件、以及實際註冊的英文名稱一致。參數名稱不動。"""
+    localizations = option.get('name_localizations') or {}
+    return localizations.get('en-US') or option.get('name')
+
+
 def build_commands(commands):
     def walk(node, path, category, group=None):
         options = node.get('options', [])
         children = [option for option in options if option.get('type') in (1, 2)]
         if children:
             for child in children:
-                name = child['name']
+                name = display_name(child)
                 child_group = name if child['type'] == 2 else group
                 yield from walk(child, [*path, name], f'{path[0]} / {child_group or "Sub Command"}', child_group)
         elif node.get('type') != 2:
@@ -36,7 +44,7 @@ def build_commands(commands):
             }
 
     return [entry for command in commands if command.get('type', 1) == 1
-            for entry in walk(command, [command['name']], '指令')]
+            for entry in walk(command, [display_name(command)], '指令')]
 
 
 def main():

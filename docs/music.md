@@ -18,11 +18,12 @@
 
 使用方式：
 
-/music play <keyword or url>
+/music play <音樂> [自動更新]
 
 參數：
 
-* `<keyword or url>`：要播放的歌曲名稱關鍵字，或支援的音樂連結
+* `<音樂>`：要播放的歌曲名稱關鍵字，或支援的音樂連結
+* `[自動更新]`：是否自動更新播放狀態
 
 範例：
 
@@ -50,9 +51,11 @@
 
 使用方式：
 
-/music volume
+/music volume <volume>
 
-音量大小請依 Discord 介面上的欄位提示輸入。
+參數：
+
+* `<volume>`：要設定的音量大小
 
 ### /music playback-history
 
@@ -69,6 +72,14 @@
 ### /music presence-playback
 
 在機器人狀態顯示目前播放的歌曲。
+
+使用方式：
+
+/music presence-playback [成員]
+
+參數：
+
+* `[成員]`：要顯示在狀態上的成員
 
 ## 注意事項
 
